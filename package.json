@@ -1,0 +1,21 @@
+{
+  "name": "mycapapp",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@sap/cds": "^10"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^3",
+    "@sap/dev-cap-tools": "^1.31.0",
+    "@sap/ux-specification": "^1.144.13"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-manageorder": "cds watch --open manageorder/webapp/index.html?sap-ui-xx-viewCache=false"
+  },
+  "private": true,
+  "sapux": [
+    "app/manageorder"
+  ]
+}
